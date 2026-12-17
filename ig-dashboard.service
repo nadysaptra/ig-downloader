@@ -1,0 +1,21 @@
+[Unit]
+Description=Story Vault - IG story downloader dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/ig-downloader
+ExecStart=/usr/bin/python3 /root/ig-downloader/dashboard.py
+Environment=PYTHONUNBUFFERED=1
+# Environment=DASH_PORT=8765
+# Environment=DASH_PASSWORD=change-me
+Restart=on-failure
+RestartSec=5
+# Only stop the dashboard itself on restart/stop - never the download
+# runs it started with "Force run".
+KillMode=process
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,257 @@
+{
+  "cycles": [
+    {
+      "start": 1797436148.8729067,
+      "end": 1797436229.4474542,
+      "duration": 81,
+      "users": 2,
+      "files": 0,
+      "bytes": 0,
+      "approx": false,
+      "exact": false
+    }
+  ],
+  "user_errors": {
+    "nook.napa": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "iambaiifernn": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "xiianger": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "amberchan65": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "cocoxiyyy_": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "ejahazel__": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "kinandaputriii": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "tiaraaurelie_17": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "fbyana": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "hnxtasia": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "lyyyy.chn": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "717_xiong": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "cocopie.cos": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "kainaoa_tawan": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "gammhup_": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "dream.knnp": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "penyegarhariimu": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    },
+    "12": {
+      "msg": "[Wed Dec 16 09:39:12 PM WIB 2026] Sleeping 14s after @12-16: user not found] penyegarhariimu",
+      "kind": "notfound",
+      "ts": null
+    },
+    "pemersatu.bangsakita": {
+      "msg": "[instagram][error] NotFoundError: Requested user could not be found",
+      "kind": "missing",
+      "ts": null
+    }
+  },
+  "alert_sent": {
+    "skip": 1797423226.2829623,
+    "rate": 1797459367.0504727,
+    "session": 1797435644.6064048
+  },
+  "tg_last": {
+    "ok": true,
+    "ts": 1797459367.9091468,
+    "msg": "Sent."
+  },
+  "cleanup_last": null,
+  "history": [
+    {
+      "ts": 1797424557.555537,
+      "action": "settings",
+      "detail": "retention_days, disk_max_pct, retention_require_sent",
+      "source": "dashboard 192.168.1.3"
+    },
+    {
+      "ts": 1797432933.4973671,
+      "action": "rate-limit pause",
+      "detail": "30 min (2x 429 within 10 min)",
+      "source": "auto"
+    },
+    {
+      "ts": 1797434733.9976447,
+      "action": "rate-limit resume",
+      "detail": "pause finished",
+      "source": "auto"
+    },
+    {
+      "ts": 1797435644.6008575,
+      "action": "session check",
+      "detail": "logged_out: Instagram redirected the check to the home page - the session is not valid. Paste a fresh sessionid.",
+      "source": "auto"
+    },
+    {
+      "ts": 1797435939.8809786,
+      "action": "kill duplicates",
+      "detail": "",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797436068.3747137,
+      "action": "save cookie",
+      "detail": "sessionid ...st7Ww4",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797436128.5114949,
+      "action": "save cookie",
+      "detail": "sessionid ...st7Ww4",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797436251.4366229,
+      "action": "stop all",
+      "detail": "0 process(es)",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797436258.599458,
+      "action": "kill duplicates",
+      "detail": "",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797436261.4020982,
+      "action": "stop all",
+      "detail": "0 process(es)",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797436503.5340424,
+      "action": "save cookie",
+      "detail": "sessionid ...st7Ww4",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797439047.4847171,
+      "action": "save cookie",
+      "detail": "sessionid ...st7Ww4",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797439049.0888767,
+      "action": "session check",
+      "detail": "working: Instagram didn't confirm the login to this check, but stories downloaded fine 2026-12-16 21:41 with no login errors since - the session works.",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797440360.4736097,
+      "action": "force run",
+      "detail": "PID 42641",
+      "source": "dashboard 192.168.1.6"
+    },
+    {
+      "ts": 1797441295.392573,
+      "action": "rate-limit pause",
+      "detail": "30 min (2x 429 within 10 min)",
+      "source": "auto"
+    },
+    {
+      "ts": 1797443095.6276765,
+      "action": "rate-limit resume",
+      "detail": "pause finished",
+      "source": "auto"
+    },
+    {
+      "ts": 1797449457.3994772,
+      "action": "rate-limit pause",
+      "detail": "60 min (2x 429 within 10 min)",
+      "source": "auto"
+    },
+    {
+      "ts": 1797451242.010847,
+      "action": "backup",
+      "detail": "ig-backup-20261217-0300.tar.gz (633.0 KB)",
+      "source": "auto"
+    },
+    {
+      "ts": 1797453059.3977244,
+      "action": "rate-limit resume",
+      "detail": "pause finished",
+      "source": "auto"
+    },
+    {
+      "ts": 1797459367.0431895,
+      "action": "rate-limit pause",
+      "detail": "120 min (2x 429 within 10 min)",
+      "source": "auto"
+    }
+  ],
+  "rate_pause": null,
+  "session_check": {
+    "state": "working",
+    "msg": "Instagram didn't confirm the login to this check, but stories downloaded fine 2026-12-17 02:27 with no login errors since - the session works.",
+    "username": "",
+    "ts": 1797466253.370317,
+    "source": "auto"
+  },
+  "backup_last": {
+    "ts": 1797451242.0045614,
+    "name": "ig-backup-20261217-0300.tar.gz",
+    "size": 648231
+  }
+}
